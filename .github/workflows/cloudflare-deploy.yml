@@ -15,7 +15,7 @@ cache-mode: none
 
 jobs:
   deploy:
-    uses: yearn/yearn-gha/.github/workflows/cloudflare-deploy.yml@7fefbd1d4f12a24818f0228555d172fa01e91df8
+    uses: yearn/yearn-gha/.github/workflows/cloudflare-deploy.yml@30eb0a155b1b257160d3307b63994f1f705f5fc8
     with:
       project: yearn-docs
       sync-secrets: false
