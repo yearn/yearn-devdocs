@@ -6,7 +6,7 @@
     "directory": "build",
     "not_found_handling": "404-page"
   },
-  "workers_dev": true,
+  "workers_dev": false,
   "env": {
     "preview": {
       "workers_dev": true
