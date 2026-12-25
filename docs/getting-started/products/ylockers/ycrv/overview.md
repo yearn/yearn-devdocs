@@ -37,7 +37,7 @@ ___
 
 <PrettyLink>[Contract Addresses](/developers/addresses/ycrv-contracts)</PrettyLink>
 <PrettyLink>[yCRV UI](https://ycrv.yearn.fi)</PrettyLink>
-<PrettyLink>[UI Source Code](https://github.com/yearn/ylockers-ui-ycrv)</PrettyLink>
+<PrettyLink>[UI Source Code](https://github.com/yearn/ylockers-ui)</PrettyLink>
 <PrettyLink>[Yearn Boosted Staker Source Code](https://github.com/yearn/yearn-boosted-staker)</PrettyLink>
 <PrettyLink>[crvhub.com - Liquid Lockers Tracker](https://crvhub.com/wrappers)</PrettyLink>
 <PrettyLink>[yLockers Discord Channel](https://discord.com/channels/734804446353031319/1186417376275730552)</PrettyLink>
